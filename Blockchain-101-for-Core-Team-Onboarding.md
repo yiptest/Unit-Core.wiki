@@ -1,10 +1,11 @@
-This can help you with onboarding blockchain ecosystem.
+This can help you with onboarding the blockchain ecosystem.
 
 Watch this video from the Polkadot team, minutes 3:00 to 36:00, to get a brief overview on:
 
 * Brief History of Internet
 * What is blockchain?
 * Brief History of Blockchain & Crypto
+* What are issues with legacy blockchains such as Ethereum and Bitcoin?
 
 They then speak about Polkadot chain. We'll have documents for UnitChain ready soon.
 
