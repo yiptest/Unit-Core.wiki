@@ -1,11 +1,14 @@
 Welcome to this Unit Core Team Wiki.
 Here you can find our Team Resources. 
 
-Team Meetings on Zoom
+Unit Core Team Meetings on Zoom (team members share updates from their Unit activities)
 
 **Tuesday, 10am UTC**
 
 **Thursday, 4pm UTC**
+
+Unit Core Team Well-Being meeting (team members share about personal events, conquests, and celebrate togetherness): 
+Takes place once a month. We follow the moon schedule. 
 
 **Main communication channel:** Unit Core Team Telegram
 
